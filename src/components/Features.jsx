@@ -391,7 +391,7 @@ export default function Features({ onOpenRegistration }) {
                   ) : (
                     <>
                       <Sparkles className="w-4 h-4 text-clay" />
-                      <span>Planifier &middot; Commencer l'essai</span>
+                      <span>Planifier un enlèvement</span>
                     </>
                   )}
                 </button>

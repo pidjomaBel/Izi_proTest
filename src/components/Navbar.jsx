@@ -80,7 +80,7 @@ export default function Navbar({ onOpenRegistration }) {
           >
             <span className="btn-slide bg-moss" />
             <span className="btn-content flex items-center gap-1.5">
-              <span>Commencer l'essai</span>
+              <span>Envoyer un colis</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </span>
           </button>

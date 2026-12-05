@@ -71,29 +71,29 @@ export default function RegistrationModal({ isOpen, onClose }) {
 
             <div>
               <h3 className="font-sans font-bold text-2xl sm:text-3xl text-charcoal">
-                Compte d'Essai Activé !
+                Votre accès est activé !
               </h3>
               <p className="mt-2 text-sm text-charcoal/70 max-w-md mx-auto">
-                Bienvenue sur LivrExpress. Vos <strong>5 premières courses express &lt; 2h</strong> à Kribi sont créditées et prêtes à être déclenchées.
+                Bienvenue sur LivrExpress. Vos <strong>5 premières livraisons express &lt; 2h</strong> à Kribi sont déjà créditées. Envoyez votre premier colis quand vous voulez.
               </p>
             </div>
 
             {/* Generated Privilege Token */}
             <div className="p-5 rounded-2xl bg-cream border border-moss/20 max-w-sm mx-auto text-left space-y-2">
               <div className="text-xs font-mono text-charcoal/50 uppercase">
-                Jeton Privilège Activé
+                Votre jeton de suivi
               </div>
               <div className="font-mono text-lg font-bold text-clay tracking-wider">
                 {trackingToken}
               </div>
               <div className="text-[11px] text-charcoal/60">
-                Zone de base : <strong>{formData.zone}</strong>
+                Zone de départ : <strong>{formData.zone}</strong>
               </div>
             </div>
 
             <div className="pt-2 text-xs font-mono text-charcoal/60 flex items-center justify-center gap-2">
               <ShieldCheck className="w-4 h-4 text-green-600" />
-              <span>Un coordinateur dispatch vous contacte sur WhatsApp ({formData.phone || '+237...'})</span>
+              <span>Un coordinateur vous contacte sur WhatsApp ({formData.phone || '+237...'}) pour confirmation.</span>
             </div>
 
             <button
@@ -101,7 +101,7 @@ export default function RegistrationModal({ isOpen, onClose }) {
               className="btn-magnetic w-full py-3.5 rounded-full bg-clay text-white font-semibold text-sm shadow-lg shadow-clay/20"
             >
               <span className="btn-slide bg-moss" />
-              <span className="btn-content">Accéder à mon espace de livraison</span>
+              <span className="btn-content">Envoyer mon premier colis</span>
             </button>
           </div>
         ) : (
@@ -109,10 +109,10 @@ export default function RegistrationModal({ isOpen, onClose }) {
           <form onSubmit={handleSubmit} className="p-6 sm:p-8 space-y-5">
             <div>
               <h3 className="font-sans font-bold text-2xl sm:text-3xl text-charcoal tracking-tight">
-                Commencer l'essai 14 jours
+                Envoyer mon premier colis
               </h3>
               <p className="text-xs sm:text-sm text-charcoal/70 mt-1">
-                Activez votre accès d'expédition express en moins de 2 minutes pour Kribi et le Port.
+                Créez votre accès en 2 minutes et expédiez depuis Kribi, du Port à la Lobé.
               </p>
             </div>
 
@@ -165,7 +165,7 @@ export default function RegistrationModal({ isOpen, onClose }) {
                   />
                 </div>
                 <p className="text-[11px] text-charcoal/50 mt-1 font-mono">
-                  Pour recevoir le lien GPS télémétrique direct de vos courses.
+                  Pour recevoir le lien de suivi GPS en direct de vos colis.
                 </p>
               </div>
 
@@ -218,10 +218,10 @@ export default function RegistrationModal({ isOpen, onClose }) {
                 <span className="btn-slide bg-moss" />
                 <span className="btn-content flex items-center justify-center gap-2">
                   {isSubmitting ? (
-                    <span>Génération de votre accès Kribi...</span>
+                    <span>Création de votre accès...</span>
                   ) : (
                     <>
-                      <span>Valider mon inscription gratuite</span>
+                      <span>Créer mon accès gratuit</span>
                       <ArrowRight className="w-4 h-4" />
                     </>
                   )}
@@ -230,7 +230,7 @@ export default function RegistrationModal({ isOpen, onClose }) {
 
               <div className="flex items-center justify-center gap-2 mt-3 text-[11px] font-mono text-charcoal/60">
                 <ShieldCheck className="w-3.5 h-3.5 text-green-600" />
-                <span>Aucune carte bancaire requise · Annulation libre</span>
+                <span>Aucune carte bancaire · Sans engagement</span>
               </div>
             </div>
           </form>

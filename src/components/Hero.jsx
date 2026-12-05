@@ -35,6 +35,11 @@ export default function Hero({ onOpenRegistration }) {
         opacity: 0,
         duration: 0.7,
       }, '-=0.4')
+      .from('.hero-proof', {
+        y: 15,
+        opacity: 0,
+        duration: 0.6,
+      }, '-=0.5')
       .from('.hero-card-preview', {
         y: 40,
         opacity: 0,
@@ -79,24 +84,23 @@ export default function Hero({ onOpenRegistration }) {
               <span className="w-2 h-2 rounded-full bg-clay animate-ping" />
               <Package className="w-3.5 h-3.5 text-clay" />
               <span className="font-mono text-xs tracking-wider text-cream uppercase font-semibold">
-                Livraison de Colis Express &middot; Ville &amp; Port de Kribi
+                Livraison Express &middot; Kribi &amp; Port en eaux profondes
               </span>
             </div>
 
             {/* Hero Title with fixed preset pattern */}
             <h1 className="tracking-tight text-cream mb-6">
               <span className="hero-title-lead block font-sans font-extrabold text-3xl sm:text-5xl md:text-6xl leading-[1.05]">
-                LivrExpress est le
+                Vos colis à Kribi,
               </span>
               <span className="hero-title-italic block font-dramatic italic font-normal text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.9] text-clay mt-1 sm:mt-2">
-                Flux vital.
+                en moins de 2h.
               </span>
             </h1>
 
-            {/* Subtitle explicitly describing the delivery activity in Kribi */}
+            {/* Subtitle: concrete promise + social proof, two scannable sentences */}
             <p className="hero-desc font-sans text-base sm:text-lg md:text-xl text-cream/85 max-w-2xl font-normal leading-relaxed mb-8">
-              La flotte de coursiers express dédiée au bassin côtier de <strong>Kribi</strong>. 
-              Vos plis, colis e-commerce, pièces pour le Port et produits frais livrés en <strong>moins de 2 heures chrono</strong> avec suivi GPS en direct.
+              Du quai du Port au centre-ville, une flotte dédiée à <strong>Kribi</strong> livre vos plis urgents, colis e-commerce et pièces industrielles en <strong>moins de 2 heures</strong>. Suivi GPS en direct et preuve de remise par QR code inclus — vous savez toujours où est votre colis.
             </p>
 
             {/* CTAs with registration modal action */}
@@ -107,7 +111,7 @@ export default function Hero({ onOpenRegistration }) {
               >
                 <span className="btn-slide bg-moss" />
                 <span className="btn-content flex items-center gap-2">
-                  <span>Commencer l'essai gratuit</span>
+                  <span>Envoyer mon premier colis</span>
                   <ArrowUpRight className="w-5 h-5" />
                 </span>
               </button>
@@ -122,6 +126,22 @@ export default function Hero({ onOpenRegistration }) {
                   <span>Voir la flotte en action</span>
                 </span>
               </a>
+            </div>
+
+            {/* Trust strip: social proof at the exact decision point, right under the CTAs */}
+            <div className="hero-proof mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] text-cream/70">
+              <div className="flex items-center gap-2.5">
+                <div className="flex -space-x-2">
+                  <span className="w-6 h-6 rounded-full bg-clay border-2 border-charcoal flex items-center justify-center text-[9px] font-bold text-white">CM</span>
+                  <span className="w-6 h-6 rounded-full bg-moss border-2 border-charcoal flex items-center justify-center text-[9px] font-bold text-white">SN</span>
+                  <span className="w-6 h-6 rounded-full bg-cream border-2 border-charcoal flex items-center justify-center text-[9px] font-bold text-charcoal">AT</span>
+                </div>
+                <span><strong className="text-cream font-semibold">+340</strong> livraisons cette semaine à Kribi</span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <CheckCircle2 className="w-3.5 h-3.5 text-green-400 shrink-0" />
+                <span>SLA 120 min respecté à <strong className="text-cream font-semibold">98 %</strong></span>
+              </div>
             </div>
           </div>
 
@@ -201,7 +221,7 @@ export default function Hero({ onOpenRegistration }) {
                 className="w-full py-3 rounded-full bg-charcoal text-cream hover:bg-moss text-xs font-semibold tracking-wide transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Package className="w-3.5 h-3.5 text-clay" />
-                <span>Tester une livraison gratuite</span>
+                <span>Réserver mon enlèvement</span>
               </button>
 
             </div>
